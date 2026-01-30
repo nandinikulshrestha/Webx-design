@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Campus Portal</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Welcome animation */
+    @keyframes zoomFade {
+      0% { opacity: 0; transform: scale(0.5); }
+      40% { opacity: 1; transform: scale(1.2); }
+      60% { opacity: 1; transform: scale(1); }
+      80% { opacity: 1; transform: scale(1.1); }
+      100% { opacity: 0; transform: scale(0); }
+    }
+
+    #welcome {
+      animation: zoomFade 5s ease forwards;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    }
+
+    /* Background overlay */
+    #bg-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      backdrop-filter: blur(2px);
+      z-index: 0;
+    }
+  </style>
+
+  <!-- AUTO REDIRECT -->
+  <script>
+    setTimeout(() => {
+      window.location.href = "login.html"; // login page
+    }, 5000);
+  </script>
+</head>
+
+<body class="h-screen w-screen relative overflow-hidden flex justify-center items-center">
+
+  <!-- Background Image -->
+  <img 
+    src="https://th.bing.com/th/id/R.76c963368bbae2849da983c18046bded?rik=UrSJFHZLoS%2fAbw&riu=http%3a%2f%2fwww.thedesignfirm.in%2fimages%2frv-seminar-hall%2fmain.jpg&ehk=oM6cOPQiTq73wYR0qVVLS%2fhaQ%2bNrZp9%2fjyXvvMgUKdE%3d&risl=&pid=ImgRaw&r=0"
+    class="absolute inset-0 w-full h-full object-cover z-0"
+  >
+
+  <!-- Overlay -->
+  <div id="bg-overlay"></div>
+
+  <!-- Welcome Text -->
+  <div id="welcome" class="text-white text-5xl font-extrabold text-center z-20">
+    Gallant Knight,<br>
+    Welcome to our Smart Campus Portal
+  </div>
+
+
+</body>
+</html>

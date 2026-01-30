@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🏫 Smart Campus Resource Booking</h1>
+<button class="logout" onclick="logout()">Logout</button>
+
+<div class="resources">
+    <div class="resource-card" onclick="openBooking('Auditorium')">Auditorium</div>
+    <div class="resource-card" onclick="openBooking('Seminar Hall')">Seminar Hall</div>
+    <div class="resource-card" onclick="openBooking('Projector')">Projector</div>
+    <div class="resource-card" onclick="openBooking('Cricket Kit')">Cricket Kit</div>
+</div>
+
+<div id="bookingModal" class="modal">
+    <div class="modal-content">
+        <h3 id="resourceName"></h3>
+        <input type="date" id="date">
+        <div id="slots"></div>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
